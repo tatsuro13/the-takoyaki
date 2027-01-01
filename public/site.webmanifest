@@ -1,0 +1,17 @@
+{
+  "name": "THE TAKOYAKI",
+  "short_name": "THE TAKOYAKI",
+  "lang": "ja",
+  "description": "二本のピックでたこ焼きを返して、舟皿に盛り付ける一人称視点の料理ゲーム。",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#271912",
+  "background_color": "#271912",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

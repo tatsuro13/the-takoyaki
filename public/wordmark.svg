@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 675 112" fill-rule="evenodd">
+  <defs>
+    <path id="t" d="M0 0H66V21H45V96H21V21H0Z"/>
+    <path id="a" d="M0 96 18 0H54L72 96H47L45 80H26L24 96ZM28.5 61H42.5L35.5 16Z"/>
+    <path id="k" d="M0 0H24V39L43 0H69L46 44 70 96H43L29 62 24 70V96H0Z"/>
+    <g id="name">
+      <use href="#t"/>
+      <use href="#a" x="56"/>
+      <use href="#k" x="133"/>
+      <path d="M238-2C260-2 271 9 271 29V67C271 87 260 98 238 98S205 87 205 67V29C205 9 216-2 238-2ZM238 18Q229 18 229 29V67Q229 78 238 78T247 67V29Q247 18 238 18Z"/>
+      <path d="M273 0H299L309 36 319 0H344L321 58V96H297V58Z"/>
+      <use href="#a" x="331"/>
+      <use href="#k" x="408"/>
+      <path d="M483 0H507V96H483Z"/>
+    </g>
+  </defs>
+  <g transform="matrix(1 0 -.13 1 17 5)">
+    <rect x="0" y="16" width="132" height="69" rx="7" fill="#6c1d0b"/>
+    <rect x="0" y="12" width="132" height="69" rx="7" fill="#df391e" stroke="#fff4d6" stroke-width="3"/>
+    <g transform="translate(13.5 22.5) scale(.5)" fill="#fff8df">
+      <use href="#t"/>
+      <path d="M75 0H99V37H116V0H140V96H116V58H99V96H75ZM154 0H210V20H178V37H206V57H178V76H211V96H154Z"/>
+    </g>
+    <use href="#name" x="147" y="5" fill="#371810" stroke="#371810" stroke-width="3" stroke-linejoin="round"/>
+    <use href="#name" x="147" fill="#fff6dd"/>
+  </g>
+</svg>

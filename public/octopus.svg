@@ -1,0 +1,14 @@
+<svg viewBox="0 0 100 96" xmlns="http://www.w3.org/2000/svg">
+<g transform="rotate(-10 50 50)">
+ <g stroke="#391a0e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="#e63d22">
+  <path id="body" d="M22 54 Q16 48 17 33 C20 -5 80 -5 83 34 Q84 49 75 56 Q84 67 89 56 C96 58 96 76 79 75 Q75 75 69 70 C79 83 68 92 58 85 Q54 81 56 75 Q51 69 47 76 C46 94 23 90 27 75 Q35 61 23 72 C10 79 2 67 7 57 Q13 63 22 54Z"/>
+ </g>
+ <use href="#body" stroke="#fff4ce" stroke-width="3.8" fill="#eb4528" stroke-linejoin="round"/>
+ <path d="M17 27 Q52 36 81 22 L83 30 Q52 44 16 35Z" fill="#fff8e0"/>
+ <path d="M27 31Q38 34 53 33M59 32L75 28" stroke="#eb4528" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+ <path d="M22 28Q20 16 9 12Q5 25 22 28 M21 31Q10 27 5 35Q14 42 21 31" fill="#fff8e0" stroke="#fff8e0" stroke-width="3"/>
+ <path d="M31 19Q39 12 52 13" stroke="#ff9978" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <g fill="#371a14"><ellipse cx="35" cy="46" rx="3.4" ry="5"/><ellipse cx="64" cy="45" rx="3.4" ry="5"/><ellipse cx="50" cy="57" rx="8.1" ry="6.8" stroke="#fff6db" stroke-width="4.8"/></g>
+ <path d="M21 54l7-2M70 51l6 1" stroke="#ff9473" stroke-width="4.2" stroke-linecap="round"/>
+</g>
+</svg>
